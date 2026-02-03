@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layanan Emergency(Demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <h1>Layanan Emergency Demo</h1>
+        <p class="subtitle">Nomor penting & layanan terdekat saat darurat</p>
+        <p class="tip">Tetap tenang, gunakan tombol cepat saat panik</p>
+        <button id="darkModeToggle" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+</header>
+
+<section class="quick-actions container">
+    <button class="action-btn police" data-type="police">
+        <i class="fas fa-shield-alt"></i> Polisi
+    </button>
+    <button class="action-btn ambulance" data-type="hospital">
+        <i class="fas fa-ambulance"></i> Ambulans
+    </button>
+    <button class="action-btn fire" data-type="fire_station">
+        <i class="fas fa-fire-extinguisher"></i> Pemadam
+    </button>
+    <button class="action-btn fuel" data-type="fuel">
+        <i class="fas fa-gas-pump"></i> SPBU
+    </button>
+</section>
+
+<section class="nearby-services container">
+    <h2>Layanan Terdekat</h2>
+    <div id="services" class="cards">
+        <div class="card skeleton"></div>
+        <div class="card skeleton"></div>
+        <div class="card skeleton"></div>
+    </div>
+    <p id="location-error" class="error-message"></p>
+</section>
+
+<section class="map-section container">
+    <h2>Peta Layanan</h2>
+    <div id="map"></div>
+</section>
+
+<footer>
+    <p>Informasi bersifat referensi, hubungi nomor resmi saat darurat</p>
+    <p>&copy; 2026 Darurat & Penting di Sekitarmu</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
